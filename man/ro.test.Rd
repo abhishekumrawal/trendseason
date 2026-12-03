@@ -7,21 +7,20 @@
 ro.test(y)
 }
 \arguments{
-\item{y}{is vector representing the observed time series with n observations.}
+\item{y}{is a vector representing the observed time series with n observations.}
 }
 \value{
 Results of the relative ordering test.
 }
 \description{
-Testing for Presence of Trend using Relative Ordering Test.
+Testing for trend using the Relative Ordering Test.
 }
 \examples{
 ro.test(AirPassengers)
 }
 \author{
-Abhishek K. Umrawal
+Abhishek Umrawal
 }
 \seealso{
 \code{rank}
 }
-
