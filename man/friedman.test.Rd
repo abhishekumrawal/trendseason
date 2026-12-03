@@ -7,15 +7,15 @@
 friedman.test(y,r)
 }
 \arguments{
-\item{y}{is vector representing the observed time series with n observations.}
+\item{y}{is a vector representing the observed time series with n observations.}
 
 \item{r}{is a positive integer representing the no. of seasons.}
 }
 \value{
-Results of the Freidman test.
+Results of the Friedman test.
 }
 \description{
-Testing for Presence of Seasonality using Friedman (JASA) Test.
+Testing for seasonality using the Friedman (JASA) Test.
 }
 \examples{
 friedman.test(AirPassengers,12)
