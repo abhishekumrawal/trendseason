@@ -21,7 +21,7 @@ Testing for Presence of Seasonality using Friedman (JASA) Test.
 friedman.test(AirPassengers,12)
 }
 \author{
-Abhishek K. Umrawal
+Abhishek Umrawal
 }
 \seealso{
 \code{rank}
