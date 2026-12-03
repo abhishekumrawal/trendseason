@@ -71,7 +71,7 @@ friedman.test <- function (y = timeseries, r = seasons){
   chi_square<-sumofsquares/(c*(r+1)/2)
   p_value<-1-pchisq(chi_square,r-1)
 
-  cat("            Freidman (JASA) Test for Presence of Seasonality \n\n")
+  cat("            Friedman (JASA) Test for Presence of Seasonality \n\n")
   cat("Null Hypothesis: Absence of Seasonality, and \n")
   cat("Alternative Hypothesis: Presence of Seasonality. \n\n")
   cat("Test Statistic:",paste(round(chi_square,4)),"(Chi Sqaure with",paste(r-1),"df)","\n")
